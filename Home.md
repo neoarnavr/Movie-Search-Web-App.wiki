@@ -2,6 +2,8 @@
 
 ## Building Frontend using HTML
 - [x] Create an initial version of the webpage 
+- [ ] A better loading animation
+- [ ] Filter movies based on IMDb ratings
 
 ## Adding functionality using JavaScript
 - [x] Functionality to search for the movies
